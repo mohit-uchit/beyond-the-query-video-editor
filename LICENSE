@@ -22,9 +22,9 @@ SOFTWARE.
 
 ---
 
-The MIT licence covers the code (engine/, pipeline/, skills/). The Beyond the
-Query name, the BTQ logo and the badge (assets/brand/ and the <Mark> and
-<Badge> components in engine/src/brand.tsx) are the identity of the Beyond the
+The MIT licence covers the skill text and code. The Beyond the Query name, the
+BTQ logo and the badge (brand/, including the <Mark> and <Badge> components in
+brand/Mark.tsx) are the identity of the Beyond the
 Query channel and are not licensed for use as your own brand. Use them to make
 Beyond the Query videos; for your own channel, swap in your own logo and name.
 Audio licences are in LICENSE-ASSETS.md.
