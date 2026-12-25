@@ -1,0 +1,11 @@
+{
+  "name": "beyond-the-query",
+  "owner": { "name": "mohit-uchit", "url": "https://github.com/mohit-uchit" },
+  "plugins": [
+    {
+      "name": "btq-video-editor",
+      "source": "./",
+      "description": "Edit raw recordings into finished, branded Beyond the Query videos: 8 styles, 10 accents, copyright-free music and sound effects."
+    }
+  ]
+}

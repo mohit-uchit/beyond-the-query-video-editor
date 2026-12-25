@@ -1,0 +1,11 @@
+node_modules/
+engine/public/jobs/
+engine/out/
+engine/.remotion/
+out/
+*.props.json
+assets/music/*.wav
+__pycache__/
+.venv/
+.DS_Store
+.env

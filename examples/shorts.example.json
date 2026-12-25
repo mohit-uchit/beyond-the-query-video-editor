@@ -1,0 +1,4 @@
+[
+  { "id": "1", "from": 42.0, "to": 88.0, "hook": "Test your ML API in *30 seconds*", "layout": "stack", "cta": "Full video on *Beyond the Query*" },
+  { "id": "2", "from": 131.5, "to": 170.0, "hook": "Deploy on every *push*", "layout": "crop", "cropX": 0.45, "style": "bold" }
+]

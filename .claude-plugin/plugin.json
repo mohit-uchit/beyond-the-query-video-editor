@@ -1,0 +1,10 @@
+{
+  "name": "btq-video-editor",
+  "version": "1.0.0",
+  "description": "Beyond the Query video editor: give Claude a raw recording and a style, get back a finished, branded 16:9 video with clean audio, captions, motion graphics, music, Shorts, a thumbnail and YouTube copy.",
+  "author": { "name": "mohit-uchit", "url": "https://github.com/mohit-uchit" },
+  "homepage": "https://github.com/mohit-uchit/beyond-the-query-video-editor",
+  "repository": "https://github.com/mohit-uchit/beyond-the-query-video-editor",
+  "license": "MIT",
+  "keywords": ["video", "editing", "remotion", "ffmpeg", "youtube", "shorts", "captions", "brand-kit"]
+}
